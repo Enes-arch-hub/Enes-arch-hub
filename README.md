@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FBE,100:00F7FF&height=190&section=header&text=Enes%20Mumeita&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=16&animation=fadeIn" />
 
