@@ -1,6 +1,5 @@
 <div align="center">
 
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F7FF,50:7B2FBE,100:00F7FF&height=190&section=header&text=Enes%20Mumeita&fontSize=58&fontColor=ffffff&fontAlignY=38&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE%20%7C%20DATA%20SCIENCE&descAlignY=60&descSize=16&animation=fadeIn" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=750&lines=Enes+Mumeita+%7C+Data+Analyst+in+Progress;Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Exploring+Data+%7C+Building+Insights;From+Raw+Data+to+Meaningful+Decisions;Always+Learning.+Always+Building." />
